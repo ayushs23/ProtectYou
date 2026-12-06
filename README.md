@@ -95,5 +95,3 @@ The focused .NET tests cover claim creation/validation, archive audit retention,
 4. Add cursor pagination/virtualized tables for very large books of claims (the API caps each response at 100; current UI requests one page).
 5. Add multi-currency amounts/exchange-rate provenance, claim concurrency/ETag handling, retention policies, and production monitoring/secrets management.
 6. Add broader API and browser automation tests. No deployment pipeline is included, per the assessment.
-
-The assessment asks for iterative Git history. This workspace began without Git metadata; review the generated files, initialize/version the repository, and commit the reviewed milestones before submission.
