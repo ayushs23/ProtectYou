@@ -1,0 +1,35 @@
+<main class="login-page">
+  <div class="login-brand">
+    <span class="brand-mark">P</span>
+    <span>ProtectYou <small>INSURANCE</small></span>
+  </div>
+  <section class="login-card">
+    <div class="login-icon" aria-hidden="true">⌑</div>
+    <p class="eyebrow">CLAIMS WORKBENCH</p>
+    <h1>Welcome back</h1>
+    <p class="login-copy">Sign in to review and manage your claims.</p>
+
+    @if (errorMessage()) {
+      <div class="error-banner" role="alert">{{ errorMessage() }}</div>
+    }
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <label for="email">Work email</label>
+      <input id="email" type="email" autocomplete="username" formControlName="email" />
+      @if (form.controls.email.touched && form.controls.email.invalid) {
+        <span class="field-error">Enter a valid email address.</span>
+      }
+
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" formControlName="password" />
+
+      <button class="sign-in-button" type="submit" [disabled]="submitting()">
+        {{ submitting() ? 'Signing in…' : 'Sign in to workbench' }}
+        <span aria-hidden="true">→</span>
+      </button>
+    </form>
+
+    <div class="secure-note"><span aria-hidden="true">●</span> Secure access for claims teams</div>
+  </section>
+  <footer>© 2026 ProtectYou Insurance <span>Claims operations, made clearer.</span></footer>
+</main>

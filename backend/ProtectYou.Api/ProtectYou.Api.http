@@ -1,0 +1,18 @@
+@baseUrl = http://localhost:5080
+
+### Health
+GET {{baseUrl}}/health
+
+### Development-only demo login
+# @name demoLogin
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "adjuster@protectyou.local",
+  "password": "Adjuster123!"
+}
+
+### List claims
+GET {{baseUrl}}/api/claims?page=1&pageSize=25&newestFirst=true
+Authorization: Bearer {{demoLogin.response.body.accessToken}}

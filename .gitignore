@@ -1,0 +1,55 @@
+# Build output
+**/bin/
+**/obj/
+**/node_modules/
+**/.angular/
+**/dist/
+**/build/
+**/out/
+**/out-tsc/
+**/coverage/
+**/TestResults/
+**/artifacts/
+**/tmp/
+**/temp/
+
+# Local IDE and machine state
+.vs/
+.idea/
+.history/
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+*.cache
+*.sln.docstates
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+!*.env.example
+!**/*.env.example
+**/appsettings.*.json
+!**/appsettings.*.example.json
+**/secrets*.json
+**/*.local
+**/*.local.*
+*.pfx
+*.key
+
+# Local assessment materials
+/AI-WORKING-JOURNAL.md
+/CECI THA - FullStack Developer (Claims).docx
+
+# Local data and uploaded claim documents
+*.db
+*.db-shm
+*.db-wal
+**/App_Data/
+*.log
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
