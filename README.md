@@ -94,4 +94,4 @@ The focused .NET tests cover claim creation/validation, archive audit retention,
 3. Replace local disk with private object storage, malware scanning/content inspection, and a durable background processing/outbox workflow for large uploads. Current upload is async streamed I/O, not a durable queue.
 4. Add cursor pagination/virtualized tables for very large books of claims (the API caps each response at 100; current UI requests one page).
 5. Add multi-currency amounts/exchange-rate provenance, claim concurrency/ETag handling, retention policies, and production monitoring/secrets management.
-6. Add broader API and browser automation tests. No deployment pipeline is included, per the assessment.
+6. Add broader API and browser automation tests. No deployment pipeline is included
