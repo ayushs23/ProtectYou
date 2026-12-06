@@ -83,6 +83,9 @@ app.UseAuthorization();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+    app.UseSwaggerUI(options =>
+        options.SwaggerEndpoint("/openapi/v1.json", "ProtectYou API v1"));
+    app.MapGet("/", () => Results.Redirect("/swagger/index.html"));
     using var scope = app.Services.CreateScope();
     var dbContext = scope.ServiceProvider.GetRequiredService<ClaimsDbContext>();
     await DatabaseInitializer.InitializeDevelopmentDatabaseAsync(dbContext);

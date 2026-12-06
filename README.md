@@ -44,7 +44,7 @@ adjuster@protectyou.local
 Adjuster123!
 ```
 
-The demo account is seeded in `appsettings.Development.json`; do not reuse it outside a local Development environment. API health is at `http://localhost:5080/health`. Development OpenAPI JSON is at `http://localhost:5080/openapi/v1.json`.
+The demo account is seeded in `appsettings.Development.json`; do not reuse it outside a local Development environment. Open `http://localhost:5080` for Swagger UI. API health is at `http://localhost:5080/health`, and the OpenAPI JSON is at `http://localhost:5080/openapi/v1.json`.
 
 ## Use SQL Server
 
